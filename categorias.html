@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categorias</title>
+    <link rel="stylesheet" href="categorias.css">
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap');
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Categorias</h1>
+            <div class="header-actions">
+                <a href="produtos.html" class="link-nav">← Produtos</a>
+                <button type="button" onclick="abrirFormulario()">+ NOVA CATEGORIA</button>
+            </div>
+        </header>
+
+        <section id="tabela">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nome</th>
+                        <th>Ativo</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody id="tabelaBody">
+                </tbody>
+            </table>
+        </section>
+    </div>
+
+    <div id="overlay" style="display: none;">
+        <div id="modal">
+            <h2>Nova Categoria</h2>
+            <form>
+                <label for="inputNome">Nome</label>
+                <input type="text" id="inputNome" placeholder="Ex: Eletrônicos">
+
+                <button type="button" onclick="salvarCategoria()">Salvar</button>
+                <button type="button" onclick="fecharFormulario()">✕ Fechar</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="categorias.js"></script>
+</body>
+</html>

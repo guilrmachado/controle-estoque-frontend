@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos</title>
+    <link rel="stylesheet" href="produtos.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap');
+    </style>
+</head>
+<body>
+    <div class ="container">
+        <header>
+            <h1>Produtos em Estoque</h1>
+            <button type="button" onclick="abrirFormulario()">+ NOVO PRODUTO</button>
+            <a href="categorias.html" class="link-nav">Categorias →</a>
+        </header>
+        <div class="busca">
+            <input type="text" id="inputBusca" placeholder="Buscar produto..." oninput="filtrarProdutos()">
+        </div>
+        <section id="tabela">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nome</th>
+                        <th>Categoria</th>
+                        <th>Preço</th>
+                        <th>Estoque</th>
+                        <th>Ativo</th>
+                    </tr>
+                </thead>
+                <tbody id="tabelaBody">
+                     
+                </tbody>
+            </table>
+        </section>
+    </div>
+    <div id="overlay" style="display: none;">
+        <div id="modal">
+            <form>
+                <label>Nome</label>
+                <input type="text" id="inputNome" placeholder="Ex: Notebook">
+
+                <label>Preço</label>
+                <input type="number" id="inputPreco" placeholder="Ex: 3500">
+
+                <label>Quantidade em Estoque</label>
+                <input type="number" id="inputQtd" placeholder="Ex: 10">
+
+                <label>Categoria</label>
+                <select id="inputCategoria">
+                    <option value="">Selecione...</option>
+                </select>
+
+                <button type="button" onclick="salvarProduto()">Salvar</button>
+                <button type="button" onclick="fecharFormulario()">✕ Fechar</button>
+            </form>
+        </div>
+    </div>
+    <div id="overlayVenda" style="display: none;">
+        <div id="modalVenda">
+            <h2>Registrar Venda</h2>
+            <label for="inputVendaQtd">Quantidade vendida</label>
+            <input type="number" id="inputVendaQtd" placeholder="Ex: 2" min="1">
+            <button type="button" onclick="confirmarVenda()">Confirmar</button>
+            <button type="button" onclick="fecharVenda()">✕ Fechar</button>
+        </div>
+    </div>
+    <p id="eu">Desenvolvido por Guilherme Rodrigues Machado</p>
+    <script src="produtos.js"></script>
+</body>
+</html>
