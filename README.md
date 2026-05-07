@@ -2,6 +2,10 @@
 
 Sistema fullstack para gerenciamento de produtos e categorias, desenvolvido com Java Spring Boot no back-end e HTML, CSS e JavaScript no front-end.
 
+## ⚙️ Back-end
+API desenvolvida em Java Spring Boot.  
+[github.com/guilrmachado/controle-estoque](https://github.com/guilrmachado/controle-estoque)
+
 ---
 
 ## 🖥️ Telas do Sistema
